@@ -1,0 +1,10 @@
+{
+  "name": "Tabel — умный дом",
+  "short_name": "Tabel",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#070c22",
+  "theme_color": "#0b1230",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
